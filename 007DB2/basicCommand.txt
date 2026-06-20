@@ -1,0 +1,11 @@
+to insert data from CLI(terminal) = 
+db.student.insertMany([
+   { name: "Anamika", age: 20, course: "BTech" },
+   { name: "Rahul", age: 21, course: "BCA" },
+   { name: "Priya", age: 19, course: "BSc" }
+])
+
+we need to know mangodb functions (find,updateOne)
+
+
+ejs

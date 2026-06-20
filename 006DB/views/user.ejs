@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Student registration</h1>
+    <h3>name: <%=student.name %></h3>
+
+    <% if(student.age>=18){ %>
+        <h3>eligible to vote</h3>
+    <%  }else{ %>
+        <h3>Not eligible </h3>
+    <% } %>
+</body>
+</html>
