@@ -13,6 +13,7 @@ fruits.push("Lichi")
 fruits.pop()
 
 
+
 // to add new element = in  start
 // .unshift()
 
